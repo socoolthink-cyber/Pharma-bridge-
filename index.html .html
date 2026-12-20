@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pharma Bridge – B2B pharmaceutical marketplace</title>
+<meta name="claude:search" content="Pharma Bridge is a B2B pharmaceutical marketplace website concept. Visitors discover manufacturers, browse a product catalogue, and sign in with OTP verification or register. It uses a lavender, peach, sage and butter pastel palette with large navy type, resembling a premium creative SaaS startup site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--lav:#A9A5D2;--navy:#25263B;--cloud:#F8F6FC;--peach:#E9B8A9;--sage:#C9D8C5;--butter:#E9DDAF;--bg:var(--cloud);--ink:var(--navy);--card:#fff;--mut:#5d5e78;--line:#25263b1f;--hero:var(--lav);--btn:var(--navy);--btnt:#fff;--r:28px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17182a;--ink:#F8F6FC;--card:#25263B;--mut:#b6b5cf;--line:#f8f6fc26;--btn:#A9A5D2;--btnt:#25263B}}
+:root[data-theme="dark"]{--bg:#17182a;--ink:#F8F6FC;--card:#25263B;--mut:#b6b5cf;--line:#f8f6fc26;--btn:#A9A5D2;--btnt:#25263B}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo,.btn{font-family:Manrope,DM Sans,system-ui,sans-serif}
+h1{font-size:clamp(2.6rem,7.5vw,6rem);line-height:1;font-weight:800;letter-spacing:-.04em}
+h2{font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+h3{font-size:1.25rem;font-weight:700}
+p{color:var(--mut);max-width:60ch}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.15rem}
+.nl{display:flex;gap:28px;font-weight:500;font-size:.95rem}
+.nl a{opacity:.75;transition:opacity .2s}.nl a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.pri{background:var(--btn);color:var(--btnt)}
+.sec{background:#fff;color:var(--navy);border-color:#25263b26}
+.gh{background:transparent;color:var(--ink);border-color:var(--line)}
+.sm{padding:10px 20px}
+@media(max-width:760px){.nl{display:none}}
+.hero{background:var(--hero);color:var(--navy);border-radius:0 0 56px 56px;padding:64px 0 88px}
+.hero p{color:#25263bcc;font-size:1.15rem;margin:24px 0 32px}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.net{width:100%;height:auto}
+.float{animation:fl 6s ease-in-out infinite}.float.b{animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+section.s{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.cat{border-radius:var(--r);padding:28px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;color:var(--navy);transition:transform .3s,border-radius .3s}
+.cat:hover{transform:translateY(-6px);border-radius:40px 20px 40px 20px}
+.cat p{color:#25263bb3;font-size:.9rem}
+.c1{grid-column:span 4;background:var(--peach)}.c2{grid-column:span 2;background:var(--sage)}.c3{grid-column:span 2;background:var(--butter)}.c4{grid-column:span 4;background:var(--lav)}
+@media(max-width:760px){.cats{grid-template-columns:1fr}.cat{grid-column:auto!important;min-height:150px}}
+.ic{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:transform .3s,border-color .3s}
+.mc:hover{transform:translateY(-4px);border-color:var(--lav)}
+.av{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;font:800 1.1rem Manrope;color:var(--navy);margin-bottom:18px}
+.tag{display:inline-block;font-size:.8rem;padding:4px 12px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin:12px 6px 0 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chip{padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 .9rem Inter;cursor:pointer;transition:background .2s}
+.chip[aria-pressed=true]{background:var(--lav);color:var(--navy);border-color:var(--lav)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.st{padding:28px;border-radius:var(--r);color:var(--navy)}.st .n{display:block;font:800 3rem/1 Manrope;margin-bottom:40px}.st p{color:#25263bb3}
+.st:nth-child(2){margin-top:40px}
+@media(max-width:760px){.st:nth-child(n){margin-top:0}}
+.cta{background:var(--navy);color:#F8F6FC;border-radius:56px;padding:72px 40px;text-align:center;position:relative;overflow:hidden}
+.cta p{color:#d6d4ea;margin:20px auto 32px}
+.cta:before,.cta:after{content:"";position:absolute;border-radius:50%;width:260px;height:260px;opacity:.9}
+.cta:before{background:var(--lav);left:-90px;top:-90px}.cta:after{background:var(--peach);right:-80px;bottom:-110px}
+.cta>*{position:relative;z-index:1}
+.cta .pri{background:#F8F6FC;color:var(--navy)}
+footer{padding:64px 0 40px;border-top:1px solid var(--line);margin-top:96px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+footer a{display:block;color:var(--mut);margin:8px 0;font-size:.92rem}footer h3{font-size:.95rem}
+.pg{padding:56px 0 0}
+.aud{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;font-size:.9rem;color:#25263bcc}.aud b{display:block;font-family:Manrope;color:var(--navy)}@media(max-width:560px){.aud{grid-template-columns:1fr}}
+.ed{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.ed svg{width:100%;height:auto;border-radius:var(--r)}@media(max-width:800px){.ed{grid-template-columns:1fr}}
+.tbl{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:1.6fr 1fr 1fr auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 22px}
+@media(max-width:700px){.row{grid-template-columns:1fr 1fr}}
+.auth{min-height:calc(100vh - 72px);display:grid;grid-template-columns:1fr 1fr}
+.auth aside{background:var(--lav);color:var(--navy);padding:64px 48px;display:flex;flex-direction:column;justify-content:end;border-radius:0 56px 56px 0}
+.auth aside p{color:#25263bcc}
+.auth main{display:grid;place-items:center;padding:40px 24px}
+.fm{width:100%;max-width:400px;display:grid;gap:16px}
+label{font-weight:500;font-size:.9rem;display:grid;gap:6px}
+input,select{font:400 1rem Inter;padding:14px 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+input:focus{outline:none;border-color:var(--lav);box-shadow:0 0 0 4px #a9a5d255}
+.otp{display:flex;gap:10px}.otp input{width:100%;text-align:center;font:800 1.5rem Manrope;padding:14px 0}
+@media(max-width:800px){.auth{grid-template-columns:1fr}.auth aside{border-radius:0 0 40px 40px;padding:40px 24px;order:-1}}
+.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:32px 0}
+@media(max-width:800px){.dg{grid-template-columns:1fr 1fr}}
+.kpi{border-radius:var(--r);padding:24px;color:var(--navy)}.kpi b{display:block;font:800 2.2rem Manrope}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);background:var(--navy);color:#fff;padding:14px 24px;border-radius:99px;transition:transform .4s;z-index:50}
+.toast.on{transform:translate(-50%,0)}
+[data-view]{display:none}[data-view].on{display:block}[data-view="login"].on,[data-view="otp"].on,[data-view="register"].on{display:grid}
+.err{color:#a0463a;font-size:.85rem;min-height:1.2em}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-cap" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-35 12 12)"/><path d="M10 7.5l4 5"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15zM5 19l8-8"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.500 6-11 6-11z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.500-4.500"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></symbol>
+<symbol id="lg" viewBox="0 0 32 32"><circle cx="9" cy="16" r="7" fill="#A9A5D2"/><circle cx="23" cy="16" r="7" fill="#E9B8A9" style="mix-blend-mode:multiply"/><path d="M9 16h14" stroke="#25263B" stroke-width="2.500" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<nav><div class="wrap">
+<a class="logo" href="#home"><svg width="32" height="32"><use href="#lg"/></svg>Pharma Bridge</a>
+<div class="nl"><a href="#directory">Manufacturers</a><a href="#catalogue">Products</a><a href="#home" data-go="how">How it works</a></div>
+<div style="display:flex;gap:8px"><a class="btn gh sm" href="#login">Log in</a><a class="btn pri sm" href="#register">Get started</a></div>
+</div></nav>
+
+<!-- HOME -->
+<div data-view="home">
+<header class="hero"><div class="wrap hg">
+<div>
+<h1>Connecting Pharma. Creating Possibilities.</h1>
+<p>One powerful bridge between pharmaceutical manufacturers, PCD companies and distributors. Find the right partners. Build what’s next.</p>
+<div class="ctas"><a class="btn pri" href="#directory">Explore manufacturers</a><a class="btn sec" href="#register">Join Pharma Bridge</a></div>
+<p style="margin:40px 0 12px;font:700 1rem Manrope;color:var(--navy)">Built for better business. Designed around you.</p>
+<ul class="aud"><li><b>For manufacturers</b>Turn expertise into opportunity</li><li><b>For PCD companies</b>Find your next growth partner</li><li><b>For distributors</b>Discover a wider world of pharma</li></ul>
+</div>
+<svg class="net" viewBox="0 0 400 380" role="img" aria-label="Network of manufacturers, PCD companies and distributors connected by a central bridge">
+<g stroke="#25263B" stroke-width="1.500" fill="none" opacity=".55"><path d="M200 190L80 80M200 190L330 70M200 190L60 280M200 190L340 290M200 190L200 40M200 190L200 345"/></g>
+<circle cx="200" cy="190" r="64" fill="#25263B"/><circle cx="200" cy="190" r="86" fill="none" stroke="#25263B" stroke-dasharray="3 7"/>
+<g stroke="#F8F6FC" stroke-width="2.500" stroke-linecap="round" fill="none"><path d="M168 200q32-40 64 0M168 200v10M232 200v10M178 190v20M222 190v20M200 177v33"/></g>
+<g class="float"><circle cx="80" cy="80" r="38" fill="#E9B8A9"/><use href="#i-flask" x="62" y="62" width="36" height="36" class="ic" style="color:#25263B"/><circle cx="330" cy="70" r="30" fill="#C9D8C5"/><use href="#i-cap" x="315" y="55" width="30" height="30" class="ic" style="color:#25263B"/></g>
+<g class="float b"><circle cx="60" cy="280" r="32" fill="#E9DDAF"/><use href="#i-truck" x="44" y="264" width="32" height="32" class="ic" style="color:#25263B"/><circle cx="340" cy="290" r="40" fill="#F8F6FC"/><use href="#i-box" x="322" y="272" width="36" height="36" class="ic" style="color:#25263B"/><circle cx="200" cy="40" r="22" fill="#F8F6FC"/><circle cx="200" cy="345" r="22" fill="#E9B8A9"/></g>
+</svg>
+</div></header>
+
+<section class="s"><div class="wrap">
+<div class="head"><h2>Your next opportunity<br>starts here.</h2><a class="btn gh" href="#catalogue">View products</a></div>
+<div class="cats">
+<a class="cat c1" href="#catalogue"><svg class="ic"><use href="#i-cap"/></svg><div><h3>Pharmaceuticals</h3><p>Tablets, capsules & more</p></div></a>
+<a class="cat c2" href="#catalogue"><svg class="ic"><use href="#i-leaf"/></svg><div><h3>Nutraceuticals</h3><p>Wellness, backed by science</p></div></a>
+<a class="cat c3" href="#directory"><svg class="ic"><use href="#i-truck"/></svg><div><h3>PCD franchise</h3><p>Build your own success story</p></div></a>
+<a class="cat c4" href="#directory"><svg class="ic"><use href="#i-flask"/></svg><div><h3>Contract manufacturing</h3><p>Your vision. Expertly made.</p></div></a>
+
+</div></div></section>
+
+<section class="s" style="padding-top:0"><div class="wrap">
+<div class="head"><div><h2>Meet your next<br>business partner.</h2></div><a class="btn gh" href="#directory">View all manufacturers</a></div>
+<div class="mg" id="featured"></div>
+<p style="margin-top:20px;font-size:.9rem">A preview of the marketplace. Company names and listings are illustrative.</p>
+</div></section>
+
+<section class="s" id="how"><div class="wrap">
+<h2 style="margin-bottom:48px;max-width:14ch">From discovery to possibility.</h2>
+<div class="steps">
+<div class="st" style="background:var(--peach)"><span class="n">01</span><h3>Make yourself known</h3><p>Create your business profile and tell the network what makes you different.</p></div>
+<div class="st" style="background:var(--sage)"><span class="n">02</span><h3>Find your people</h3><p>Explore manufacturers and products that fit your business ambitions.</p></div>
+<div class="st" style="background:var(--butter)"><span class="n">03</span><h3>Build something bigger</h3><p>Start a conversation and turn the right connection into lasting growth.</p></div>
+
+</div></div></section>
+
+<section class="s" style="padding-top:0"><div class="wrap ed">
+<svg viewBox="0 0 480 360" role="img" aria-label="Abstract pharmaceutical production line"><rect width="480" height="360" fill="#C9D8C5"/><circle cx="390" cy="70" r="40" fill="#E9B8A9"/><rect y="250" width="480" height="40" fill="#25263B"/><g fill="#F8F6FC"><rect x="40" y="170" width="46" height="80" rx="12"/><rect x="130" y="150" width="46" height="100" rx="12"/><rect x="220" y="170" width="46" height="80" rx="12"/><rect x="310" y="150" width="46" height="100" rx="12"/><rect x="400" y="170" width="46" height="80" rx="12"/></g><g fill="#A9A5D2"><rect x="40" y="150" width="46" height="26" rx="8"/><rect x="130" y="130" width="46" height="26" rx="8"/><rect x="220" y="150" width="46" height="26" rx="8"/><rect x="310" y="130" width="46" height="26" rx="8"/><rect x="400" y="150" width="46" height="26" rx="8"/></g></svg>
+<div><h2>Big ambitions need better connections.</h2><p style="margin:20px 0 28px">Pharma is a world of expertise. We’re making it easier for that expertise to find its next opportunity, bringing the industry together in one thoughtfully designed space.</p><a class="btn pri" href="#register">Become part of the network</a></div>
+</div></section>
+<section class="wrap"><div class="cta"><h2>Your next big possibility<br>is one connection away.</h2><p>For the businesses moving healthcare forward.</p><a class="btn pri" href="#register">Join Pharma Bridge</a></div></section>
+</div>
+
+<!-- DIRECTORY -->
+<div data-view="directory"><div class="wrap pg">
+<h2>Manufacturer directory</h2><p style="margin:12px 0 28px">Verified manufacturers across India. Filter by what they make.</p>
+<div class="chips" id="chips"></div><div class="mg" id="dirgrid"></div></div></div>
+
+<!-- CATALOGUE -->
+<div data-view="catalogue"><div class="wrap pg">
+<h2>Products</h2><p style="margin:12px 0 28px">Compare products and send an enquiry to the manufacturer.</p>
+<div class="tbl" id="prod"></div></div></div>
+
+<!-- LOGIN -->
+<div data-view="login" class="auth">
+<aside><h2>Welcome back to the bridge.</h2><p style="margin-top:16px">Log in with your email. We’ll send a one-time code, or use Google.</p></aside>
+<main><form class="fm" id="fLogin"><h3 style="font-size:1.8rem">Log in</h3>
+<label>Email address<input id="ph" type="email" placeholder="you@company.com" autocomplete="email" required></label><div class="err" id="e1"></div>
+<button class="btn pri" type="submit">Send code</button><button class="btn sec" type="button" data-google style="border-color:var(--line)">Continue with Google</button>
+<p style="font-size:.9rem">New here? <a href="#register" style="text-decoration:underline">Create an account</a></p></form></main></div>
+
+<!-- OTP -->
+<div data-view="otp" class="auth">
+<aside><h2>One quick check.</h2><p style="margin-top:16px">This keeps every account on Pharma Bridge verified.</p></aside>
+<main><form class="fm" id="fOtp"><h3 style="font-size:1.8rem">Enter your code</h3><p id="otpmsg">We sent a 6-digit code to your phone.</p>
+<div class="otp" id="otp"></div><div class="err" id="e2"></div>
+<button class="btn pri" type="submit">Verify and continue</button>
+<button class="btn gh" type="button" id="resend">Resend code</button></form></main></div>
+
+<!-- REGISTER -->
+<div data-view="register" class="auth">
+<aside><h2>Join the network.</h2><p style="margin-top:16px">Free to join. Verified within 48 hours.</p></aside>
+<main><form class="fm" id="fReg"><h3 style="font-size:1.8rem">Create your account</h3>
+<label>Company name<input id="co" required autocomplete="organization"></label>
+<label>I am a<select id="role"><option>Manufacturer</option><option>PCD company</option><option>Distributor</option></select></label>
+<label>Work email<input id="ph2" type="email" placeholder="you@company.com" autocomplete="email" required></label>
+<button class="btn pri" type="submit">Create account</button><button class="btn sec" type="button" data-google style="border-color:var(--line)">Continue with Google</button>
+<p style="font-size:.9rem">Already a member? <a href="#login" style="text-decoration:underline">Log in</a></p></form></main></div>
+
+<!-- DASHBOARD -->
+<div data-view="dashboard"><div class="wrap pg">
+<h2 id="hi">Good to see you</h2><p style="margin-top:8px">Here’s what’s happening with your enquiries.</p>
+<div class="dg">
+<div class="kpi" style="background:var(--lav)"><b>12</b>New enquiries</div>
+<div class="kpi" style="background:var(--peach)"><b>5</b>Quotes sent</div>
+<div class="kpi" style="background:var(--sage)"><b>38</b>Products listed</div>
+<div class="kpi" style="background:var(--butter)"><b>3</b>Deals closed</div></div>
+<h3 style="margin-bottom:14px">Recent enquiries</h3>
+<div class="tbl" id="enq"></div>
+<button class="btn gh" style="margin-top:24px" id="out">Log out</button></div></div>
+
+<footer><div class="wrap fg">
+<div><a class="logo" href="#home" style="margin-bottom:12px"><svg width="28" height="28"><use href="#lg"/></svg>Pharma Bridge</a><p style="font-size:.9rem">Bridging expertise. Building possibilities.</p></div>
+<div><h3>Marketplace</h3><a href="#directory">Manufacturers</a><a href="#catalogue">Products</a></div>
+<div><h3>Let’s connect</h3><a href="#register">Join Pharma Bridge</a><a href="#login">Log in</a></div>
+
+</div><div class="wrap" style="margin-top:40px"><p style="font-size:.85rem">© 2026 Pharma Bridge. All rights reserved. Built for the business of better healthcare.</p></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const M=[["Aurevia Lifesciences","Formulations","Ahmedabad, Gujarat","var(--lav)","Formulations · Third-party manufacturing"],["Vistara Biopharma","PCD franchise","Baddi, Himachal Pradesh","var(--peach)","PCD franchise · General medicines"],["Elara Healthcare","Nutraceuticals","Hyderabad, Telangana","var(--sage)","Nutraceuticals · Wellness"],["Meridian Contract Labs","Contract manufacturing","Pune, Maharashtra","var(--butter)","Contract manufacturing · Tablets"],["Soleil Wellness","Nutraceuticals","Haridwar, Uttarakhand","var(--peach)","Nutraceuticals · Herbal"],["Kaveri Pharmaceuticals","Formulations","Chennai, Tamil Nadu","var(--lav)","Formulations · Injectables"]];
+const P=[["Paracetamol 500 mg tablets","Aurevia Lifesciences","Formulations"],["Ashwagandha extract capsules","Soleil Wellness","Nutraceuticals"],["Ceftriaxone 1 g injection","Kaveri Pharmaceuticals","Formulations"],["Multivitamin tablets","Elara Healthcare","Nutraceuticals"],["Antacid syrup, PCD range","Vistara Biopharma","PCD franchise"]];
+const $=s=>document.querySelector(s),cats=["All",...new Set(M.map(m=>m[1]))];
+const card=m=>`<article class="mc"><div class="av" style="background:${m[3]}">${m[0].split(" ").map(w=>w[0]).join("").slice(0,2)}</div><h3>${m[0]}</h3><p style="font-size:.9rem">${m[2]}</p><span class="tag">${m[4]}</span><p style="font-size:.8rem;margin-top:10px">Illustrative listing</p><a class="btn gh sm" style="margin-top:14px" href="#register">Connect with manufacturer</a></article>`;
+$("#featured").innerHTML=M.slice(0,3).map(card).join("");
+function draw(f){$("#dirgrid").innerHTML=M.filter(m=>f=="All"||m[1]==f).map(card).join("");$("#chips").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==f}" data-c="${c}">${c}</button>`).join("")}
+$("#chips").onclick=e=>{if(e.target.dataset.c)draw(e.target.dataset.c)};draw("All");
+$("#prod").innerHTML=P.map(p=>`<div class="row"><div><h3 style="font-size:1.05rem">${p[0]}</h3></div><span>${p[1]}</span><span class="tag" style="margin:0;justify-self:start">${p[2]}</span><button class="btn pri sm" data-enq="${p[0]}">Send enquiry</button></div>`).join("");
+$("#prod").onclick=e=>{if(e.target.dataset.enq)sendEnq(e.target.dataset.enq)};
+const o=$("#otp");o.innerHTML="<input maxlength=1 inputmode=numeric aria-label=Digit>".repeat(6);
+o.oninput=e=>{e.target.value=e.target.value.replace(/\D/g,"");if(e.target.value&&e.target.nextElementSibling)e.target.nextElementSibling.focus()};
+o.onkeydown=e=>{if(e.key=="Backspace"&&!e.target.value&&e.target.previousElementSibling)e.target.previousElementSibling.focus()};
+/* ===== BACKEND: paste your Supabase values (Settings > API) ===== */
+const SUPABASE_URL="https://fkhndpxbtscpimyvmsff.supabase.co",SUPABASE_ANON_KEY="sb_publishable_VM5QtPqwB4-nBec23vOBbg_uo8bcTNf";
+const sb=supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{flowType:"pkce"}});
+let session=null,email="";
+const okE=v=>/^\S+@\S+\.\S+$/.test(v);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),3000)}
+async function sendOtp(e,data,create){email=e;const {error}=await sb.auth.signInWithOtp({email:e,options:{shouldCreateUser:create,data}});if(error)return toast(error.message);$("#otpmsg").textContent="We sent a code to "+e+".";location.hash="otp";toast("Check your inbox")}
+$("#fLogin").onsubmit=e=>{e.preventDefault();const v=$("#ph").value.trim();if(!okE(v))return $("#e1").textContent="Enter a valid email address.";$("#e1").textContent="";sendOtp(v,undefined,false)};
+$("#fReg").onsubmit=e=>{e.preventDefault();const v=$("#ph2").value.trim();if(!okE(v))return toast("Enter a valid email address.");sendOtp(v,{company:$("#co").value.trim(),role:$("#role").value},true)};
+$("#resend").onclick=()=>email&&sendOtp(email,undefined,true);
+$("#fOtp").onsubmit=async e=>{e.preventDefault();const c=[...o.children].map(i=>i.value).join("");if(c.length<6)return $("#e2").textContent="Enter the full code.";const {error}=await sb.auth.verifyOtp({email,token:c,type:"email"});if(error)return $("#e2").textContent="That code is wrong or has expired.";$("#e2").textContent="";location.hash="dashboard"};
+document.querySelectorAll("[data-google]").forEach(b=>b.onclick=()=>sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname+"#dashboard"}}));
+$("#out").onclick=async()=>{await sb.auth.signOut();location.hash="home"};
+async function sendEnq(name){const p=P.find(x=>x[0]==name);if(!session){toast("Log in to send an enquiry");location.hash="login";return}const {error}=await sb.from("enquiries").insert({product:p[0],manufacturer:p[1]});toast(error?"Couldn’t send. Try again.":"Enquiry sent for "+p[0])}
+async function loadEnq(){const {data,error}=await sb.from("enquiries").select("product,manufacturer,status").order("created_at",{ascending:false}).limit(10);$("#enq").innerHTML=error?"<p>Couldn’t load enquiries.</p>":data.length?data.map(r=>`<div class="row"><b>${esc(r.product)}</b><span>${esc(r.manufacturer)}</span><span class="tag" style="margin:0;justify-self:start">${esc(r.status)}</span><span></span></div>`).join(""):"<p>No enquiries yet. Send one from Products.</p>"}
+function loadDash(){const u=session&&session.user;if(!u)return;const m=u.user_metadata||{};$("#hi").textContent="Welcome, "+(m.company||m.full_name||u.email);loadEnq()}
+function navBtns(){const [a,b]=document.querySelectorAll("nav .btn");if(session){a.textContent="Dashboard";a.href="#dashboard";b.textContent="Log out";b.href="#home";b.onclick=()=>sb.auth.signOut()}else{a.textContent="Log in";a.href="#login";b.textContent="Get started";b.href="#register";b.onclick=null}}
+function go(){const h=location.hash;if(h=="#dashboard"&&!session)location.hash="login";else{route();if(h=="#dashboard"&&session)loadDash()}}
+
+function route(){const h=(location.hash||"#home").slice(1),v=document.querySelector(`[data-view="${h}"]`)?h:"home";
+document.querySelectorAll("[data-view]").forEach(s=>s.classList.toggle("on",s.dataset.view==v));window.scrollTo(0,0);
+if(h=="how"){location.hash="home";setTimeout(()=>$("#how").scrollIntoView(),50)}}
+document.querySelector('[data-go="how"]').onclick=e=>{e.preventDefault();if((location.hash||"#home")!="#home")location.hash="home";setTimeout(()=>$("#how").scrollIntoView({behavior:"smooth"}),60)};
+sb.auth.onAuthStateChange((ev,s)=>{session=s;navBtns();if(ev=="SIGNED_IN"&&["#login","#otp","#register"].includes(location.hash))location.hash="dashboard";else if(ev=="SIGNED_OUT"||ev=="SIGNED_IN")go()});
+addEventListener("hashchange",go);
+sb.auth.getSession().then(({data})=>{session=data.session;navBtns();go()});
+
+</script>
+</body>
+</html>
